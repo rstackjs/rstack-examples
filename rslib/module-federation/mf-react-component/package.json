@@ -21,16 +21,17 @@
   "devDependencies": {
     "@module-federation/enhanced": "^2.9.2",
     "@module-federation/rsbuild-plugin": "^2.9.2",
-    "@module-federation/storybook-addon": "^6.0.21",
+    "@module-federation/storybook-addon": "^6.0.23",
+    "@rsbuild/core": "~2.3.4",
     "@rsbuild/plugin-react": "^2.1.1",
     "@rslib/core": "^1.1.0",
     "@types/react": "^19.3.0",
     "http-server": "^14.1.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "storybook": "^10.6.1",
-    "storybook-addon-rslib": "^3.6.1",
-    "storybook-react-rsbuild": "^3.6.1",
+    "storybook": "^11.0.0",
+    "storybook-addon-rslib": "^4.0.0",
+    "storybook-react-rsbuild": "^4.0.0",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
