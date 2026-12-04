@@ -10,6 +10,7 @@ packages:
 dedupePeers: true
 
 minimumReleaseAgeExclude:
+  - '@module-federation/*'
   - '@rslib/*'
   - '@rstackjs/*'
   - 'rsbuild-plugin-*'
