@@ -6,8 +6,8 @@
   "scripts": {
     "test": "rstest run",
     "test:coverage": "rstest run --coverage",
-    "test:coverage:html": "rstest run --coverage --coverage.reporter=html",
-    "test:coverage:lcov": "rstest run --coverage --coverage.reporter=lcov"
+    "test:coverage:html": "rstest run --coverage --coverage.reporters=html",
+    "test:coverage:lcov": "rstest run --coverage --coverage.reporters=lcov"
   },
   "devDependencies": {
     "@rstest/core": "^0.12.3",
