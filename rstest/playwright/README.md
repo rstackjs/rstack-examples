@@ -1,7 +1,7 @@
 # Rstest Playwright Example
 
 End-to-end testing a Rsbuild + React app with
-[`@rstest/playwright`](https://rstest.rs/integration/playwright). The tests
+[`@rstest/playwright`](https://rstest.rs/guide/basic/e2e-testing). The tests
 run in Rstest's Node.js workers and use Playwright to drive a real Chromium
 page, which makes them a natural part of the same Rstest workflow as unit
 tests.
