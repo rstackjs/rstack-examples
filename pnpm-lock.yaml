@@ -2301,7 +2301,7 @@ importers:
         specifier: ^6.2.3
         version: 6.2.3
 
-  rspack/css-chunking-plugin:
+  rspack/css-chunking:
     devDependencies:
       '@rspack/cli':
         specifier: 2.2.8
