@@ -1,5 +1,5 @@
 {
-  "name": "@rspack-example/css-chunking-plugin",
+  "name": "@rspack-example/css-chunking",
   "version": "1.0.0",
   "private": true,
   "license": "MIT",
