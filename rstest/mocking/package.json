@@ -7,7 +7,7 @@
     "test": "rstest"
   },
   "devDependencies": {
-    "@rstest/core": "^0.12.3",
+    "@rstest/core": "^1.0.0",
     "typescript": "^5.9.3"
   }
 }
