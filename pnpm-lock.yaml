@@ -1297,8 +1297,8 @@ importers:
         specifier: npm:semver@6.3.1
         version: semver@6.3.1
       semver7:
-        specifier: npm:semver@7.8.1
-        version: semver@7.8.1
+        specifier: npm:semver@7.8.6
+        version: semver@7.8.6
     devDependencies:
       '@rsbuild/core':
         specifier: 2.2.12
@@ -1343,8 +1343,8 @@ importers:
         specifier: npm:semver@6.3.1
         version: semver@6.3.1
       semver7:
-        specifier: npm:semver@7.8.1
-        version: semver@7.8.1
+        specifier: npm:semver@7.8.6
+        version: semver@7.8.6
     devDependencies:
       '@rsdoctor/rspack-plugin':
         specifier: ^1.6.5
@@ -15503,16 +15503,6 @@ packages:
     resolution: {integrity: sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==}
     hasBin: true
 
-  semver@7.8.1:
-    resolution: {integrity: sha512-rkVq3IXh+4FDGch+KwzX3aV9W3kO54GyEgpvBzSyctDA6Xtd7RJQV1xmXbeQp5v7+VzLOfVqiutSE6GICgPFvg==}
-    engines: {node: '>=10'}
-    hasBin: true
-
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -25205,7 +25195,7 @@ snapshots:
       postcss-modules-scope: 3.2.0(postcss@8.5.29)
       postcss-modules-values: 4.0.0(postcss@8.5.29)
       postcss-value-parser: 4.2.0
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       '@rspack/core': 2.2.8(@module-federation/runtime-tools@2.9.2)(@swc/helpers@0.5.24)
       webpack: 5.102.1(clean-css@5.3.3)(cssnano@7.1.9)(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.29)
@@ -25974,7 +25964,7 @@ snapshots:
       natural-compare: 1.4.0
       nth-check: 2.1.1
       postcss-selector-parser: 6.1.2
-      semver: 7.8.1
+      semver: 7.8.6
       vue-eslint-parser: 9.4.3(eslint@9.39.5)(supports-color@9.4.0)
       xml-name-validator: 4.0.0
     transitivePeerDependencies:
@@ -29414,7 +29404,7 @@ snapshots:
       cosmiconfig: 9.0.0(typescript@6.0.3)
       jiti: 2.7.0
       postcss: 8.5.29
-      semver: 7.8.1
+      semver: 7.8.6
     optionalDependencies:
       '@rspack/core': 2.2.8(@module-federation/runtime-tools@2.9.2)(@swc/helpers@0.5.24)
       webpack: 5.102.1(clean-css@5.3.3)(cssnano@7.1.9)(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.29)
@@ -30685,10 +30675,6 @@ snapshots:
   semver@6.3.1: {}
 
   semver@6.3.2: {}
-
-  semver@7.8.1: {}
-
-  semver@7.8.5: {}
 
   semver@7.8.6: {}
 
@@ -32409,7 +32395,7 @@ snapshots:
       espree: 9.6.1
       esquery: 1.5.0
       lodash: 4.18.1
-      semver: 7.8.1
+      semver: 7.8.6
     transitivePeerDependencies:
       - supports-color
 
