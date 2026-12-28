@@ -8,18 +8,18 @@
     "dev": "rspack dev"
   },
   "dependencies": {
-    "vue": "3.5.43"
+    "vue": "3.5.48"
   },
   "devDependencies": {
-    "@babel/core": "7.29.7",
-    "@babel/preset-typescript": "^7.29.7",
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
-    "@types/node": "^24.19.2",
+    "@babel/core": "7.29.21",
+    "@babel/preset-typescript": "^7.29.17",
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
+    "@types/node": "^24.19.5",
     "@vue/babel-plugin-jsx": "2.0.1",
     "babel-loader": "10.1.1",
-    "rspack-vue-loader": "^17.7.2",
+    "rspack-vue-loader": "^17.7.3",
     "typescript": "^5.9.3"
   }
 }

@@ -12,24 +12,24 @@
     "start": "srvx --prod -s ../client dist/server/index.js"
   },
   "dependencies": {
-    "@tanstack/react-devtools": "^0.10.13",
-    "@tanstack/react-router": "^1.170.42",
-    "@tanstack/react-router-devtools": "^1.167.2",
-    "@tanstack/react-start": "^1.168.61",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "srvx": "^1.0.5",
-    "tailwindcss": "^4.3.3"
+    "@tanstack/react-devtools": "^0.10.17",
+    "@tanstack/react-router": "^1.172.1",
+    "@tanstack/react-router-devtools": "^1.167.7",
+    "@tanstack/react-start": "^1.170.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "srvx": "^1.0.11",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@rsbuild/core": "^2.2.12",
+    "@rsbuild/core": "^2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
-    "@rsbuild/plugin-tailwindcss": "^2.0.3",
+    "@rsbuild/plugin-tailwindcss": "^2.0.5",
     "@tailwindcss/typography": "^0.5.20",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "solid-js": "^1.9.17",
+    "solid-js": "^1.9.21",
     "typescript": "^6.0.3"
   }
 }

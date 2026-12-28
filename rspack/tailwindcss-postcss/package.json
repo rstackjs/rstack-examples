@@ -9,13 +9,13 @@
     "dev": "rspack dev"
   },
   "devDependencies": {
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
-    "@tailwindcss/postcss": "^4.3.3",
-    "autoprefixer": "10.6.1",
-    "postcss": "8.5.29",
-    "postcss-loader": "8.2.1",
-    "tailwindcss": "^4.3.3"
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
+    "@tailwindcss/postcss": "^4.3.5",
+    "autoprefixer": "10.7.1",
+    "postcss": "8.5.35",
+    "postcss-loader": "8.2.2",
+    "tailwindcss": "^4.3.5"
   }
 }

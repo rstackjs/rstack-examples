@@ -20,10 +20,10 @@
     "test": "rstest"
   },
   "devDependencies": {
-    "@rslib/core": "^1.1.0",
+    "@rslib/core": "^1.1.4",
     "@rstest/adapter-rslib": "^1.0.0",
     "@rstest/core": "^1.0.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "typescript": "^5.9.3"
   }
 }

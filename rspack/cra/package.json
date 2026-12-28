@@ -20,15 +20,15 @@
     ]
   },
   "dependencies": {
-    "@swc/helpers": "^0.5.23",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "@swc/helpers": "^0.5.24",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
-    "@rspack/plugin-react-refresh": "^2.0.2",
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
+    "@rspack/plugin-react-refresh": "^2.0.4",
     "react-refresh": "^0.19.0",
     "web-vitals": "^6.2.3"
   }

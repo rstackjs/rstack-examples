@@ -9,12 +9,12 @@
     "preview": "rsbuild preview"
   },
   "dependencies": {
-    "preact": "^11.0.1"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
-    "@rsbuild/core": "2.2.12",
+    "@rsbuild/core": "2.3.10",
     "@rsbuild/plugin-preact": "^2.1.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "typescript": "^5.9.3"
   }
 }

@@ -11,23 +11,23 @@
     "test:watch": "rstest --watch"
   },
   "dependencies": {
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
-    "@rspack/plugin-react-refresh": "^2.0.2",
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
+    "@rspack/plugin-react-refresh": "^2.0.4",
     "@rstest/adapter-rspack": "^1.0.0",
     "@rstest/core": "^1.0.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "happy-dom": "^21.0.0",
+    "happy-dom": "^21.0.4",
     "react-refresh": "^0.19.0",
     "typescript": "^5.9.3"
   }

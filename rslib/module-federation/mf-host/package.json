@@ -9,15 +9,15 @@
     "preview": "rsbuild preview"
   },
   "dependencies": {
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@module-federation/rsbuild-plugin": "^2.9.2",
-    "@rsbuild/core": "~2.2.12",
+    "@module-federation/rsbuild-plugin": "^2.9.7",
+    "@rsbuild/core": "~2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "typescript": "^5.9.3"
   }

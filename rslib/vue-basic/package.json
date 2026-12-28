@@ -18,10 +18,10 @@
   },
   "devDependencies": {
     "@rsbuild/plugin-vue": "^2.0.1",
-    "@rslib/core": "^1.1.0",
+    "@rslib/core": "^1.1.4",
     "typescript": "^5.9.3",
-    "vue": "^3.5.43",
-    "vue-tsc": "^3.3.13"
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.5"
   },
   "peerDependencies": {
     "vue": "^3.2.0"

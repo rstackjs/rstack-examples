@@ -9,15 +9,15 @@
     "dev": "rspack serve "
   },
   "dependencies": {
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
-    "@rspack/plugin-react-refresh": "^2.0.2",
-    "@types/react": "^19.3.0",
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
+    "@rspack/plugin-react-refresh": "^2.0.4",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "react-refresh": "0.19.0"
   }

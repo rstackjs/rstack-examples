@@ -12,9 +12,9 @@
     "typescript": "^5.9.3"
   },
   "devDependencies": {
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
-    "@types/node": "^24.19.2"
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
+    "@types/node": "^24.19.5"
   }
 }

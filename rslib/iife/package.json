@@ -14,8 +14,8 @@
     "dev": "rslib -w"
   },
   "devDependencies": {
-    "@rslib/core": "^1.1.0",
-    "@types/node": "^24.19.2",
+    "@rslib/core": "^1.1.4",
+    "@types/node": "^24.19.5",
     "typescript": "^5.9.3"
   }
 }

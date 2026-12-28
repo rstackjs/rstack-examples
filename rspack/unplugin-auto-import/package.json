@@ -7,14 +7,14 @@
     "dev": "rspack dev"
   },
   "dependencies": {
-    "vue": "^3.5.43"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
     "html-webpack-plugin": "5.6.8",
-    "rspack-vue-loader": "^17.7.2",
+    "rspack-vue-loader": "^17.7.3",
     "unplugin-auto-import": "^21.1.0"
   }
 }
