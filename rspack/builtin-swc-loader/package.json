@@ -10,14 +10,14 @@
   },
   "dependencies": {
     "lib3": "workspace:*",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
-    "@swc/helpers": "^0.5.23",
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
+    "@swc/helpers": "^0.5.24",
     "@swc/plugin-emotion": "^19.0.0",
     "@swc/plugin-loadable-components": "^16.0.0",
     "@swc/plugin-prefresh": "^17.0.0",

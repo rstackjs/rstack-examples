@@ -17,11 +17,11 @@
     "dev": "rslib --watch"
   },
   "devDependencies": {
-    "@lynx-js/react": "^0.127.0",
-    "@lynx-js/types": "^4.3.0",
+    "@lynx-js/react": "^0.130.2",
+    "@lynx-js/types": "^4.5.0",
     "@rsbuild/plugin-react": "^2.1.1",
-    "@rslib/core": "^1.1.0",
-    "@types/react": "^19.3.0",
+    "@rslib/core": "^1.1.4",
+    "@types/react": "^19.3.4",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {

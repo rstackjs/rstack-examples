@@ -9,18 +9,18 @@
     "preview": "rsbuild preview"
   },
   "dependencies": {
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@rsbuild/core": "2.2.12",
+    "@rsbuild/core": "2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@unocss/preset-attributify": "^66.11.0",
-    "@unocss/preset-uno": "^66.11.0",
-    "@unocss/webpack": "^66.11.0",
+    "@unocss/preset-attributify": "^66.15.0",
+    "@unocss/preset-uno": "^66.15.0",
+    "@unocss/webpack": "^66.15.0",
     "typescript": "^5.9.3"
   }
 }

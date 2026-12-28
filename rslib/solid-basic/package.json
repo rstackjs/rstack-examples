@@ -18,10 +18,10 @@
     "dev": "rslib -w"
   },
   "devDependencies": {
-    "@rsbuild/plugin-solid": "^2.0.0",
-    "@rslib/core": "^1.1.0",
-    "@solidjs/web": "^2.0.0",
-    "solid-js": "^2.0.0",
+    "@rsbuild/plugin-solid": "^2.1.1",
+    "@rslib/core": "^1.1.4",
+    "@solidjs/web": "^2.0.6",
+    "solid-js": "^2.0.6",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {

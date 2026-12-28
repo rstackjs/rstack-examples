@@ -26,8 +26,8 @@
   },
   "devDependencies": {
     "cross-env": "10.1.0",
-    "rstack": "^0.9.5",
-    "taze": "^21.3.0"
+    "rstack": "^0.10.3",
+    "taze": "^21.4.0"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.31.0"
 }

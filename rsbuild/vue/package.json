@@ -9,13 +9,13 @@
     "preview": "rsbuild preview"
   },
   "dependencies": {
-    "vue": "^3.5.43"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
-    "@rsbuild/core": "2.2.12",
+    "@rsbuild/core": "2.3.10",
     "@rsbuild/plugin-vue": "^2.0.1",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "typescript": "^5.9.3",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.4.5"
   }
 }

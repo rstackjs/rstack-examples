@@ -8,13 +8,13 @@
     "dev": "rspack dev"
   },
   "dependencies": {
-    "vue": "3.5.43"
+    "vue": "3.5.48"
   },
   "devDependencies": {
-    "@babel/core": "7.29.7",
-    "@rspack/cli": "2.2.8",
-    "@rspack/core": "2.2.8",
-    "@rspack/dev-server": "2.2.1",
+    "@babel/core": "7.29.21",
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "2.2.5",
     "@vue/babel-plugin-jsx": "2.0.1",
     "babel-loader": "10.1.1"
   }

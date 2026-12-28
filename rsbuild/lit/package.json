@@ -9,8 +9,8 @@
     "preview": "rsbuild preview"
   },
   "devDependencies": {
-    "@rsbuild/core": "2.2.12",
-    "@types/node": "^24.19.2",
+    "@rsbuild/core": "2.3.10",
+    "@types/node": "^24.19.5",
     "lit": "^3.3.3",
     "typescript": "^5.9.3"
   }

@@ -17,11 +17,11 @@
     "dev": "rslib -w"
   },
   "devDependencies": {
-    "@rsbuild/plugin-less": "^2.0.1",
+    "@rsbuild/plugin-less": "^2.2.1",
     "@rsbuild/plugin-react": "^2.1.1",
-    "@rslib/core": "^1.1.0",
-    "@types/react": "^19.3.0",
-    "react": "^19.3.0",
+    "@rslib/core": "^1.1.4",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
